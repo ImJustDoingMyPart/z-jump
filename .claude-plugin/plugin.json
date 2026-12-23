@@ -1,0 +1,9 @@
+{
+  "name": "z-jump",
+  "version": "0.1.0",
+  "description": "/z <keywords> moves your Claude Code session to the directory zoxide picks",
+  "author": { "name": "ImJustDoingMyPart" },
+  "license": "MIT",
+  "repository": "https://github.com/ImJustDoingMyPart/z-jump",
+  "keywords": ["zoxide", "cd", "navigation"]
+}
