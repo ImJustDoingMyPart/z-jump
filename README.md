@@ -19,6 +19,10 @@ You need zoxide installed and already tracking your directories. At the Claude C
 /plugin install z-jump --marketplace ImJustDoingMyPart/z-jump
 ```
 
+## 🧭 When to use it
+
+`/z` is handy for quick cross-project lookups, like checking a backend endpoint while you work on the frontend: the session already knows what you're doing, so there's nothing to copy and paste. If you're starting a different task in the new project, open a fresh session in that folder. The old conversation comes along with you, takes up context and costs tokens on every turn.
+
 ## ⚠️ Limits
 
 - I have only used it on Linux with Claude Code 2.1.354. It relies on mods, so older versions may not load it.
